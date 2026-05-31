@@ -1,0 +1,79 @@
+// prisma/schema.prisma - Prisma v7
+// CATATAN: Di Prisma 7, properti `url` di datasource DIHAPUS.
+// Koneksi diatur di prisma.config.ts via adapter.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  // url TIDAK boleh ada di sini (breaking change Prisma v7)
+}
+
+// ─── Models ───────────────────────────────────────────────────
+
+model Category {
+  id        Int       @id @default(autoincrement())
+  slug      String    @unique // "sayur", "buah", "bumbu"
+  name      String    // "Sayur Segar", "Buah-buahan", "Bumbu Dapur"
+  icon      String?   // emoji atau URL icon
+  createdAt DateTime  @default(now())
+  products  Product[]
+
+  @@map("categories")
+}
+
+model Product {
+  id          Int         @id @default(autoincrement())
+  name        String
+  description String?
+  price       Int         // dalam Rupiah
+  unit        String      @default("pcs")
+  stock       Int         @default(0)
+  rating      Float       @default(5.0)
+  image       String?
+  isActive    Boolean     @default(true)
+  createdAt   DateTime    @default(now())
+  updatedAt   DateTime    @updatedAt
+
+  categoryId  Int
+  category    Category    @relation(fields: [categoryId], references: [id])
+  orderItems  OrderItem[]
+
+  @@map("products")
+}
+
+model Order {
+  id            Int         @id @default(autoincrement())
+  customerName  String?
+  customerPhone String?
+  totalAmount   Int
+  status        OrderStatus @default(PENDING)
+  waLink        String?
+  createdAt     DateTime    @default(now())
+  updatedAt     DateTime    @updatedAt
+  items         OrderItem[]
+
+  @@map("orders")
+}
+
+model OrderItem {
+  id        Int     @id @default(autoincrement())
+  qty       Int
+  price     Int     // harga snapshot saat dipesan
+
+  orderId   Int
+  order     Order   @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId Int
+  product   Product @relation(fields: [productId], references: [id])
+
+  @@map("order_items")
+}
+
+enum OrderStatus {
+  PENDING
+  CONFIRMED
+  DELIVERED
+  CANCELLED
+}

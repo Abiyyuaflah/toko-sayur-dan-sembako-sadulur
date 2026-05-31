@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Sayur Segar Harian",
+    "category": "sayur",
+    "price": 3000,
+    "rating": 5,
+    "stock": 50,
+    "unit": "ikat",
+    "description": "Sayur segar pilihan langsung dari petani lokal.",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDLvL9-o0X2ERUxUfABfppztNF8mm5Bnbvr_OrwOBUAvOsSGG1cvaHBqHi8-kiULW8Dvc19DvMxJbh5nEpjC_uG7k_uZxno3JtEs9ZpkDyEZCOaWHqZtpqWEA6dapxUt-7gnQwKAuE6ZGnFRSADL-7Ob8FGagYf--1CqDqqbRupyNmOywOMjnx-Xcnw4fnU-ImPq_4xnaBC6yOgX2ZGW9riaTE90_wUA7YOMSAmVf1DwJ1qhKfutb7nBRBAzgeEXHv_6YR_90V_bDY"
+  },
+  {
+    "id": 2,
+    "name": "Venetable",
+    "category": "sayur",
+    "price": 2000,
+    "rating": 5,
+    "stock": 40,
+    "unit": "kg",
+    "description": "Kubis segar berkualitas tinggi.",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuC3HboQqxGQW1-gVOHj_VtjWlbmou0VwZ3VSM-I7Fr4mX4OLRZ6W8EyN2d6Ri5T9GnUFu4I8djhRG_l7p6XiYKkplhmy6fMsq45th3mRjrODI6Ae8HtaBId1OH7D5RVR8H1un6hGRdyHmUmlpJjd5GzMPGDKpYE_FF4hFA73ffkZvKC-U64E6TuuHXZGfUQbR20zz988hTZQwgW9H0rXvXyt4t8HpjDkfCsxnERlESKEQDCKeQQ8Hk0C0mk3FRZd8CLHFgPZVDsAOE"
+  },
+  {
+    "id": 3,
+    "name": "Bum Senat",
+    "category": "sayur",
+    "price": 1000,
+    "rating": 5,
+    "stock": 60,
+    "unit": "buah",
+    "description": "Mentimun segar dan renyah untuk berbagai masakan.",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBpicmBoh040aYHInQ2ROBz1g-J5XwCMfqf82Bg02CWBkSisiC33AH9cCScEuMYEgUux5ZbWFxlqiEYwneOiS6EAsjjcm8J4S7CBjq261yry-tmhzxcPMf3OHbfl3h6yet-GbsvF5iJE6340tco5QTCdDNSfeH8Jwb6VSOTX6vYfd17dIfG3PremghKpPeVrUVf7ADTHYfCwBnGImQxxBJn5ogGCT_dXn2_9jRFRWQr082b3H7gc4LcE9ICQN5bqlBeocqYUTeuiN0"
+  },
+  {
+    "id": 4,
+    "name": "Kentang Pilihan",
+    "category": "sayur",
+    "price": 4500,
+    "rating": 4,
+    "stock": 35,
+    "unit": "kg",
+    "description": "Kentang pilihan terbaik untuk berbagai olahan masakan.",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBGDfYJN2RzM1QtI6NW1LQfFmGSstOn50mnUe6rq5XNwZp73v1IHhYW2vGscnq2QjVbQvBxH9WiJvkPEJv99JVittpooHQx_FzAVSDRLqMMyIHNvdtwOs7OINEbxMLB9B7aMCZ8bJ4bPciWPqwZ4tcNw1EFfKJ_Z2o3_Av0dQAlzuq3Xo5U8SOQDuw1eKiluYpsoIAmMXaysERqGSzTHBjgQnH06-8i1LtNKkTbfl1g9YD3wDLD6J4kYExkMFHnDfMOdU9mUiqP9mk"
+  },
+  {
+    "id": 5,
+    "name": "Mangga Harum Manis",
+    "category": "buah",
+    "price": 8000,
+    "rating": 5,
+    "stock": 30,
+    "unit": "kg",
+    "description": "Mangga harum manis segar langsung dari kebun.",
+    "image": "https://images.unsplash.com/photo-1553279768-865429fa0078?w=400"
+  },
+  {
+    "id": 6,
+    "name": "Bumbu Dapur Lengkap",
+    "category": "bumbu",
+    "price": 15000,
+    "rating": 5,
+    "stock": 20,
+    "unit": "paket",
+    "description": "Paket bumbu dapur lengkap siap masak.",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=400"
+  }
+]

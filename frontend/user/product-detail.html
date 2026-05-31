@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Detail Produk - Sodara's Fresh Market</title>
+  <!-- Tailwind CSS v3 CDN -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <!-- Google Fonts: Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<!-- Header -->
+<header class="bg-white sticky top-0 z-50 shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-2">
+      <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">
+        <svg class="w-6 h-6 text-green-600" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8.13,20C11.1,20 13.56,17.7 13.93,14.77C14.15,14.71 14.37,14.63 14.59,14.54C19.12,12.7 20,6 20,6L21,2L17,3C17,3 10.3,3.88 8.46,8.41C8.37,8.63 8.29,8.85 8.23,9.07C5.3,9.44 3,11.9 3,14.87C3,15.36 3.13,15.86 3.3,16.34L1,17.29L1.66,19.18C6.83,17.1 13,15 15,6M10,12C10,10.89 10.9,10 12,10C13.11,10 14,10.89 14,12C14,13.11 13.11,14 12,14C10.9,14 10,13.11 10,12Z"/>
+        </svg>
+      </div>
+      <div class="leading-none">
+        <h1 class="text-xl font-extrabold text-green-700">SODARA'S</h1>
+        <p class="text-[10px] font-bold text-gray-500 uppercase">Fresh Market</p>
+      </div>
+    </a>
+    <nav class="hidden lg:flex items-center space-x-8 text-sm font-semibold text-gray-600">
+      <a class="hover:text-green-600" href="/">BERANDA</a>
+      <a href="https://wa.me/6281542632674" target="_blank" class="hover:text-green-600 flex items-center gap-1">
+        KONTAK (WA)
+        <svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.539 2.016 2.126-.54c1.029.563 2.007.928 3.162.929h.001c3.181 0 5.767-2.587 5.768-5.766 0-3.18-2.586-5.766-5.768-5.766zm3.364 8.21c-.131.368-.763.705-1.052.75-.29.045-.572.073-1.846-.432-1.616-.641-2.635-2.26-2.715-2.366-.08-.107-.647-.862-.647-1.644 0-.782.409-1.166.556-1.321.148-.155.323-.194.43-.194.108 0 .216 0 .31.005.101.005.236-.038.37.283.134.321.458 1.115.498 1.196.04.08.067.175.013.283-.054.108-.081.189-.161.283-.081.094-.173.208-.246.284-.083.086-.17.18-.073.346.097.167.432.711.927 1.151.637.566 1.173.743 1.341.826.168.084.266.069.364-.043.098-.113.421-.492.534-.658.114-.167.228-.141.384-.084.156.057.989.467 1.161.553.171.086.286.129.329.202.043.073.043.422-.088.79zM12.004 4c-4.418 0-8 3.582-8 8 0 1.572.455 3.039 1.237 4.285L4 20l3.83-1.117C9.037 19.577 10.463 20 12.004 20c4.418 0 8-3.582 8-8s-3.582-8-8-8z"/></svg>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-12">
+  <div id="product-content" class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <!-- Skeleton Image -->
+    <div class="aspect-square bg-gray-200 animate-pulse rounded-[2.5rem]"></div>
+    <!-- Skeleton Info -->
+    <div class="space-y-6">
+      <div class="h-4 bg-gray-200 animate-pulse w-24 rounded-full"></div>
+      <div class="h-10 bg-gray-200 animate-pulse w-3/4 rounded-xl"></div>
+      <div class="h-6 bg-gray-200 animate-pulse w-1/4 rounded-xl"></div>
+      <div class="h-24 bg-gray-200 animate-pulse w-full rounded-2xl"></div>
+      <div class="h-12 bg-gray-200 animate-pulse w-full rounded-2xl"></div>
+    </div>
+  </div>
+
+  <!-- Rekomendasi / Bagian Tambahan -->
+  <section class="mt-24">
+    <h3 class="text-2xl font-extrabold mb-8">Kenapa Memilih Produk Kami?</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+      <div class="glass-card p-6 rounded-3xl text-center">
+        <div class="w-12 h-12 bg-green-100 text-green-600 rounded-2xl flex items-center justify-center mx-auto mb-4">🌿</div>
+        <h4 class="font-bold mb-2">100% Organik</h4>
+        <p class="text-sm text-gray-500">Ditanam tanpa pestisida kimia berbahaya, aman untuk keluarga.</p>
+      </div>
+      <div class="glass-card p-6 rounded-3xl text-center">
+        <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-4">🚚</div>
+        <h4 class="font-bold mb-2">Pengiriman Cepat</h4>
+        <p class="text-sm text-gray-500">Dikirim maksimal 2 jam setelah panen untuk menjaga kesegaran.</p>
+      </div>
+      <div class="glass-card p-6 rounded-3xl text-center">
+        <div class="w-12 h-12 bg-orange-100 text-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-4">🤝</div>
+        <h4 class="font-bold mb-2">Petani Lokal</h4>
+        <p class="text-sm text-gray-500">Membantu ekonomi komunitas tani lokal di sekitar Anda.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+  const API_BASE = 'http://localhost:3000/api';
+  const urlParams = new URLSearchParams(window.location.search);
+  const productId = urlParams.get('id');
+
+  async function loadProductDetail() {
+    if (!productId) {
+      window.location.href = '/';
+      return;
+    }
+
+    try {
+      const res = await fetch(`${API_BASE}/products/${productId}`);
+      const json = await res.json();
+      
+      if (!json.success) {
+        document.getElementById('product-content').innerHTML = `
+          <div class="col-span-2 text-center py-20">
+            <h2 class="text-2xl font-bold text-gray-400">Produk tidak ditemukan</h2>
+            <a href="/" class="text-green-600 font-bold mt-4 inline-block">Kembali ke Beranda</a>
+          </div>
+        `;
+        return;
+      }
+
+      renderDetail(json.data);
+    } catch (err) {
+      console.error(err);
+    }
+  }
+
+  function renderDetail(p) {
+    const container = document.getElementById('product-content');
+    container.innerHTML = `
+      <div class="relative group">
+        <div class="absolute -inset-4 bg-green-200/30 rounded-[3rem] blur-2xl group-hover:bg-green-300/40 transition-all"></div>
+        <img src="${p.image}" alt="${p.name}" 
+          class="relative w-full aspect-square object-cover rounded-[2.5rem] shadow-2xl border-4 border-white"
+          onerror="this.src='https://placehold.co/600x600/f0fdf4/16a34a?text=Produk+Segar'"/>
+        <div class="absolute top-6 left-6 bg-white/90 backdrop-blur px-4 py-2 rounded-2xl shadow-sm">
+          <span class="text-xs font-black text-green-700 tracking-widest uppercase">${p.category.name}</span>
+        </div>
+      </div>
+
+      <div class="space-y-8">
+        <div class="space-y-2">
+          <div class="flex items-center gap-1 text-orange-400">
+            ${'★'.repeat(Math.round(p.rating))}${'☆'.repeat(5 - Math.round(p.rating))}
+            <span class="text-gray-400 text-sm ml-2 font-medium">(4.8/5.0)</span>
+          </div>
+          <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">${p.name}</h2>
+          <p class="text-3xl font-black text-green-700">Rp${p.price.toLocaleString('id-ID')}<span class="text-gray-400 text-base font-bold"> / ${p.unit}</span></p>
+        </div>
+
+        <div class="bg-white/50 border border-gray-100 p-6 rounded-3xl space-y-3">
+          <h4 class="font-bold text-gray-900 border-b border-gray-100 pb-2">Tentang Produk</h4>
+          <p class="text-gray-600 leading-relaxed">${p.description || 'Produk kualitas terbaik pilihan dari Sodara\'s Fresh Market, dijamin segar sampai ke tangan Anda.'}</p>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="flex bg-white border border-gray-200 rounded-2xl p-1.5 shadow-sm">
+             <button onclick="updateQty(-1)" class="w-12 h-12 flex items-center justify-center font-bold text-xl hover:bg-gray-100 rounded-xl">−</button>
+             <input type="number" id="qty-input" value="1" min="1" class="w-16 text-center font-black text-lg focus:outline-none bg-transparent"/>
+             <button onclick="updateQty(1)" class="w-12 h-12 flex items-center justify-center font-bold text-xl hover:bg-gray-100 rounded-xl">+</button>
+          </div>
+          <button onclick="handleAddToCart(${p.id})"
+            class="flex-1 bg-orange-500 hover:bg-orange-600 text-white font-black py-4 rounded-2xl shadow-lg shadow-orange-200 transition-all hover:-translate-y-1 active:scale-95 uppercase tracking-widest text-sm">
+            Tambah ke Keranjang
+          </button>
+        </div>
+
+        <div class="flex items-center gap-6 pt-4 border-t border-gray-100">
+          <div class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg>
+            <span class="text-xs font-bold text-gray-500">Stok: ${p.stock} ${p.unit}</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg>
+            <span class="text-xs font-bold text-gray-500">Garansi Segar</span>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function updateQty(delta) {
+    const input = document.getElementById('qty-input');
+    let val = parseInt(input.value) + delta;
+    if (val < 1) val = 1;
+    input.value = val;
+  }
+
+  function handleAddToCart(id) {
+    // Logic tambahkan ke keranjang (bisa disambungkan ke localStorage index.html)
+    const qty = parseInt(document.getElementById('qty-input').value);
+    alert('Produk ditambahkan ke keranjang!');
+  }
+
+  loadProductDetail();
+</script>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<footer class="bg-gray-900 text-white pt-20 pb-10 mt-20">
+  <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+    <div class="space-y-6">
+      <div class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center">
+          <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8.13,20C11.1,20 13.56,17.7 13.93,14.77C14.15,14.71 14.37,14.63 14.59,14.54C19.12,12.7 20,6 20,6L21,2L17,3C17,3 10.3,3.88 8.46,8.41C8.37,8.63 8.29,8.85 8.23,9.07C5.3,9.44 3,11.9 3,14.87C3,15.36 3.13,15.86 3.3,16.34L1,17.29L1.66,19.18C6.83,17.1 13,15 15,6M10,12C10,10.89 10.9,10 12,10C13.11,10 14,10.89 14,12C14,13.11 13.11,14 12,14C10.9,14 10,13.11 10,12Z"/></svg>
+        </div>
+        <h2 class="text-xl font-black tracking-tight uppercase">SODARA'S FRESH</h2>
+      </div>
+      <p class="text-gray-400 text-sm leading-relaxed">Penyedia sayuran dan kebutuhan dapur segar pilihan yang langsung dipanen dari kebun untuk keluarga Anda.</p>
+    </div>
+    <div>
+      <h4 class="font-bold text-lg mb-6 underline decoration-green-500 decoration-2 underline-offset-8">Menu Cepat</h4>
+      <ul class="space-y-4 text-gray-400 text-sm font-medium">
+        <li><a href="/" class="hover:text-green-500 transition-colors">Beranda</a></li>
+        <li><a href="https://wa.me/6281542632674" target="_blank" class="hover:text-green-500 transition-colors">Hubungi Kami (WA)</a></li>
+        <li><a href="#" class="hover:text-green-500 transition-colors">Tentang Kami</a></li>
+        <li><a href="#" class="hover:text-green-500 transition-colors">Syarat & Ketentuan</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-bold text-lg mb-6 underline decoration-green-500 decoration-2 underline-offset-8">Kategori</h4>
+      <ul class="space-y-4 text-gray-400 text-sm font-medium">
+        <li><a href="/?category=sayur" class="hover:text-green-500 transition-colors">Sayuran Segar</a></li>
+        <li><a href="/?category=buah" class="hover:text-green-500 transition-colors">Buah-buahan</a></li>
+        <li><a href="/?category=bumbu" class="hover:text-green-500 transition-colors">Bumbu Dapur</a></li>
+        <li><a href="/" class="hover:text-green-500 transition-colors">Semua Produk</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-bold text-lg mb-6 underline decoration-green-500 decoration-2 underline-offset-8">Kontak</h4>
+      <ul class="space-y-4 text-gray-400 text-sm font-medium">
+        <li class="flex items-start gap-3">
+          <span class="text-green-500">📍</span>
+          <span>Jl. Kebun Sayur No. 45, Kota Segar</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-green-500">📞</span>
+          <span>081542632674</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-green-500">✉️</span>
+          <span>halo@sodarafresh.com</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-4 pt-10 border-t border-gray-800 text-center text-gray-500 text-xs font-bold tracking-widest uppercase">
+    <p>© 2025 Sodara's Fresh Market. All Rights Reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
